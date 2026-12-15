@@ -18,4 +18,8 @@ Claude Code pertenecen al repositorio de origen.
 
 ## Creative Toolkit
 
-Incluye 15 skills y 6 perfiles adicionales para web, Godot 2D, Blender, edición de clips y vídeo programático/IA local. Consulta [catálogo, packs y guía de instalación](docs/creative-toolkit.md). Instala solo lo necesario con el [instalador selectivo](scripts/install_pack.py) (Python 3.9+). No se modifica la configuración global ni se instala software externo. Las skills nuevas y los perfiles adicionales son instrucciones originales; los 49 perfiles anteriores permanecen intactos.
+La primera ampliación incluye 15 skills y 6 perfiles adicionales para web, Godot 2D, Blender, edición de clips y vídeo programático/IA local. Consulta [catálogo, packs y guía de instalación](docs/creative-toolkit.md). Instala solo lo necesario con el [instalador selectivo](scripts/install_pack.py) (Python 3.9+). No se modifica la configuración global ni se instala software externo. Las skills nuevas y los perfiles adicionales son instrucciones originales; los 49 perfiles anteriores permanecen intactos.
+
+## Biblioteca ampliada de programación, diseño y vídeo
+
+Estado actual: **35 skills originales y 66 agentes** (49 originales + 17 perfiles adicionales). Nueve packs selectivos, incluyendo backend CodeIgniter/JS, diseño, foto, vídeo, juego 2D y mantenimiento. Consulta [catálogo upstream](docs/upstream-catalog.md) y [manifiesto completo](packs.json). Los plugins de terceros no se instalan ni se duplican automáticamente; se documentan sus enlaces, condiciones y dependencias. Usa el instalador con dry run por defecto.

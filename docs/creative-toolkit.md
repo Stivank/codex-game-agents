@@ -2,7 +2,7 @@
 
 Ampliación original de este repositorio: instrucciones y perfiles reutilizables, no aplicaciones ni modelos descargados. Los 49 agentes originales se conservan. Instala por proyecto, no todo globalmente. No requiere MCP ni API externa de pago; las herramientas opcionales deben estar instaladas y autorizadas.
 
-## Packs
+## Packs iniciales
 
 | Pack | Skills | Agentes sugeridos |
 |---|---|---|
@@ -30,3 +30,17 @@ Selecciona un pack por proyecto. Ejecuta primero una prueba pequeña. Los agente
 ## Estado de validación
 
 Los archivos son instrucciones, no resultados gráficos garantizados. Validar activación y ejecución con la versión instalada de Codex y las dependencias locales antes de usarlos en producción. El instalador solo copia recursos seleccionados y nunca instala programas.
+
+## Ampliación: programación, diseño y medios
+
+Consulta [catálogo upstream](upstream-catalog.md) para plugins oficiales, Runway, HyperFrames y herramientas locales. El manifiesto [packs.json](../packs.json) es la fuente de verdad de cada pack, incluidos los ampliados web, game-2d y video.
+
+| Pack adicional | Enfoque |
+|---|---|
+| backend | PHP/CodeIgniter 4, MySQL, JavaScript, APIs, seguridad, pruebas y defensa académica |
+| design | Diseño UI, ilustración infantil, diseño de personajes y composición |
+| photo | Edición fotográfica no destructiva, miniaturas y recursos |
+| video-paid-optional | Evaluar Runway, sin consumir créditos por defecto |
+| maintenance | Curar biblioteca, depurar, entregar y coordinar con poco contexto |
+
+No se instala software, MCP ni API de pago. La incorporación de las instrucciones al repositorio no significa que estén activadas en una instalación local de Codex.

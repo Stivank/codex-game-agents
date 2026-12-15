@@ -4,11 +4,14 @@
       "web-performance-audit",
       "web-visual-regression",
       "web-asset-pipeline",
-      "lean-agent-orchestration"
+      "lean-agent-orchestration",
+      "ui-design-system",
+      "storybook-art-direction"
     ],
     "agents": [
       "web-performance-reviewer",
-      "accessibility-specialist"
+      "accessibility-specialist",
+      "frontend-visual-designer"
     ]
   },
   "game-2d": {
@@ -17,14 +20,19 @@
       "godot-2d-art-vfx",
       "godot-save-and-qa",
       "blender-to-2d-assets",
-      "lean-agent-orchestration"
+      "lean-agent-orchestration",
+      "game-character-concept",
+      "sprite-sheet-production",
+      "tower-defense-balance"
     ],
     "agents": [
       "godot-gdscript-specialist",
       "godot-shader-specialist",
       "game-designer",
       "qa-tester",
-      "blender-sprite-specialist"
+      "blender-sprite-specialist",
+      "game-character-artist",
+      "tower-defense-balance-analyst"
     ]
   },
   "video": {
@@ -35,13 +43,19 @@
       "ffmpeg-video-export",
       "local-ai-video-workflow",
       "video-rights-and-monetization-qa",
-      "lean-agent-orchestration"
+      "lean-agent-orchestration",
+      "video-audio-narration",
+      "hyperframes-video-production",
+      "content-format-experiments"
     ],
     "agents": [
       "short-video-editor",
       "educational-video-producer",
       "media-release-reviewer",
-      "local-video-generation-specialist"
+      "local-video-generation-specialist",
+      "motion-graphics-designer",
+      "audio-postproduction-specialist",
+      "content-strategy-analyst"
     ]
   },
   "3d-optional": {
@@ -52,6 +66,68 @@
     "agents": [
       "blender-sprite-specialist",
       "technical-artist"
+    ]
+  },
+  "backend": {
+    "skills": [
+      "codeigniter4-mvc",
+      "php-mysql-data-model",
+      "vanilla-js-api-ui",
+      "rest-api-contracts",
+      "backend-auth-security",
+      "debug-and-test-small-change",
+      "explainable-student-code",
+      "git-project-release",
+      "lean-agent-orchestration"
+    ],
+    "agents": [
+      "codeigniter-backend-specialist",
+      "vanilla-js-specialist",
+      "backend-security-reviewer"
+    ]
+  },
+  "design": {
+    "skills": [
+      "ui-design-system",
+      "storybook-art-direction",
+      "web-visual-regression",
+      "game-character-concept",
+      "image-compositing-and-thumbnails"
+    ],
+    "agents": [
+      "frontend-visual-designer",
+      "art-director",
+      "game-character-artist"
+    ]
+  },
+  "photo": {
+    "skills": [
+      "photo-nondestructive-retouch",
+      "image-compositing-and-thumbnails",
+      "web-asset-pipeline"
+    ],
+    "agents": [
+      "photo-editing-specialist"
+    ]
+  },
+  "video-paid-optional": {
+    "skills": [
+      "runway-provider-evaluation"
+    ],
+    "agents": [
+      "local-video-generation-specialist"
+    ]
+  },
+  "maintenance": {
+    "skills": [
+      "skill-library-audit",
+      "debug-and-test-small-change",
+      "git-project-release",
+      "lean-agent-orchestration"
+    ],
+    "agents": [
+      "skill-library-curator",
+      "security-engineer"
     ]
   }
 }
