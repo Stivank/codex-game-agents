@@ -34,3 +34,6 @@ Revisión de referencias: 2026-12-15. Esta es una lista de selección, no softwa
 
 ## Política de selección
 Para cada proyecto: elegir pack local, después solo una skill relevante y como máximo los subagentes que aporten valor. Los perfiles TOML y SKILL.md no incluyen modelos ni créditos. Los repositorios de terceros se enlazan, no se redistribuyen aquí. No se verificaron todos sus ejecutables ni se ejecutaron sus instaladores.
+
+## Optimización de contexto (opt-in)
+Consulta [guía de activación y desactivación](token-optimization.md) para RTK, Context Mode, Serena, Microsoft TokenEconomizer y Caveman, además de los mecanismos nativos de Codex. Ningún plugin, MCP, proxy o hook se instala al clonar este repositorio. RTK manual es la primera recomendación; los demás son opcionales.

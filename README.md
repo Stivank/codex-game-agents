@@ -22,4 +22,8 @@ La primera ampliación incluye 15 skills y 6 perfiles adicionales para web, Godo
 
 ## Biblioteca ampliada de programación, diseño y vídeo
 
-Estado actual: **35 skills originales y 66 agentes** (49 originales + 17 perfiles adicionales). Nueve packs selectivos, incluyendo backend CodeIgniter/JS, diseño, foto, vídeo, juego 2D y mantenimiento. Consulta [catálogo upstream](docs/upstream-catalog.md) y [manifiesto completo](packs.json). Los plugins de terceros no se instalan ni se duplican automáticamente; se documentan sus enlaces, condiciones y dependencias. Usa el instalador con dry run por defecto.
+Estado actual: **45 skills originales y 69 agentes** (49 originales + 20 perfiles adicionales). Once packs selectivos, incluyendo backend CodeIgniter/JS, diseño, foto, vídeo, juego 2D y mantenimiento. Consulta [catálogo upstream](docs/upstream-catalog.md) y [manifiesto completo](packs.json). Los plugins de terceros no se instalan ni se duplican automáticamente; se documentan sus enlaces, condiciones y dependencias. Usa el instalador con dry run por defecto.
+
+## Optimización de tokens y modo estudio
+
+Nuevos packs `token-optimization` y `study`. [Guía completa de activación y desactivación](docs/token-optimization.md): RTK manual, Context Mode, Serena, TokenEconomizer y Caveman como integraciones opcionales. Se recomienda instalar solo lo necesario, sin hooks globales ni MCP automáticos. [Helper RTK de proyecto](scripts/rtk_project.py) con dry run por defecto; requiere RTK instalado. Ninguna integración externa se activa al clonar o copiar las skills. El modo estudio conserva las explicaciones completas.

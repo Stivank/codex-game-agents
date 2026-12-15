@@ -129,5 +129,30 @@
       "skill-library-curator",
       "security-engineer"
     ]
+  },
+  "token-optimization": {
+    "skills": [
+      "context-engineering",
+      "token-budget-management",
+      "rtk-workflow",
+      "context-mode-workflow",
+      "semantic-code-search",
+      "session-handoff",
+      "progressive-documentation",
+      "token-usage-benchmark",
+      "concise-execution"
+    ],
+    "agents": [
+      "context-engineer",
+      "token-efficiency-auditor",
+      "project-memory-manager"
+    ]
+  },
+  "study": {
+    "skills": [
+      "study-mode",
+      "explainable-student-code"
+    ],
+    "agents": []
   }
 }
