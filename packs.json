@@ -1,0 +1,57 @@
+{
+  "web": {
+    "skills": [
+      "web-performance-audit",
+      "web-visual-regression",
+      "web-asset-pipeline",
+      "lean-agent-orchestration"
+    ],
+    "agents": [
+      "web-performance-reviewer",
+      "accessibility-specialist"
+    ]
+  },
+  "game-2d": {
+    "skills": [
+      "godot-2d-tower-defense",
+      "godot-2d-art-vfx",
+      "godot-save-and-qa",
+      "blender-to-2d-assets",
+      "lean-agent-orchestration"
+    ],
+    "agents": [
+      "godot-gdscript-specialist",
+      "godot-shader-specialist",
+      "game-designer",
+      "qa-tester",
+      "blender-sprite-specialist"
+    ]
+  },
+  "video": {
+    "skills": [
+      "clip-selection-and-edit",
+      "educational-video-research",
+      "remotion-motion-video",
+      "ffmpeg-video-export",
+      "local-ai-video-workflow",
+      "video-rights-and-monetization-qa",
+      "lean-agent-orchestration"
+    ],
+    "agents": [
+      "short-video-editor",
+      "educational-video-producer",
+      "media-release-reviewer",
+      "local-video-generation-specialist"
+    ]
+  },
+  "3d-optional": {
+    "skills": [
+      "procedural-3d-prototype",
+      "blender-to-2d-assets"
+    ],
+    "agents": [
+      "blender-sprite-specialist",
+      "technical-artist"
+    ]
+  }
+}

@@ -15,3 +15,7 @@ Perfiles adaptados de [Claude Code Game Studios](https://github.com/donchitos/cl
 (revisión `abc0de79d6ceb0b5d7aa693945849b3937afbe6a`, licencia MIT).
 El paquete incluye perfiles TOML. Los comandos, las skills y los hooks de
 Claude Code pertenecen al repositorio de origen.
+
+## Creative Toolkit
+
+Incluye 15 skills y 6 perfiles adicionales para web, Godot 2D, Blender, edición de clips y vídeo programático/IA local. Consulta [catálogo, packs y guía de instalación](docs/creative-toolkit.md). Instala solo lo necesario con el [instalador selectivo](scripts/install_pack.py) (Python 3.9+). No se modifica la configuración global ni se instala software externo. Las skills nuevas y los perfiles adicionales son instrucciones originales; los 49 perfiles anteriores permanecen intactos.
